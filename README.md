@@ -12,9 +12,9 @@ A working compliance control room demonstrating business analysis, compliance tr
 
 ## Career positioning
 
-Gurjit's practical experience across remediation, Consumer Duty, complaints, outcome testing, pensions, investments and regulated customer journeys informed the operational requirements and workflow design. This project demonstrates translating those needs into controls, monitoring, MI, escalation paths and human approval points.
+I drew on my practical experience across remediation, Consumer Duty, complaints, outcome testing, pensions, investments and regulated customer journeys to define the requirements and design the workflows. The project shows how I translate those needs into controls, monitoring, management information, escalation paths and human review.
 
-**Gurjit does not claim SMF16 status, Head of Compliance accountability, formal second-line leadership responsibility, direct GDPR operational experience or expert financial-crime practice.** The senior oversight view is inspired by the information and controls a compliance function may need, not a representation that he has performed the accountable role.
+**I do not claim to have held an SMF16 role, been accountable as Head of Compliance or held a formal second-line leadership role.** I designed the senior oversight view around the information and controls a compliance function may need. The privacy and financial crime modules show how I design oversight workflows. They do not represent direct GDPR operational experience or specialist financial crime practice.
 
 The project uses **Consumer Credit Compliance** as a generic sector description and explores practical UK financial-services oversight needs across monitoring, impact assessment, customer outcomes, privacy, governance and regulatory change. It is an independent portfolio demonstration grounded in operational experience and fictional scenarios.
 
